@@ -1,9 +1,9 @@
 # Personal Software Engineering Portfolio
 
-Welcome to the personal software engineering repository of Vinay Prasad Patil.
+Welcome to the personal software engineering repository of Lionel Messi.
 
 ## Overview
-This repository hosts the source code for my personal developer portfolio (`index.html`), showcasing technical focus areas, open-source projects, and engineering notes.
+This repository hosts the source code for my personal developer portfolio (`index.html`), showcasing technical focus areas, open-source projects, and engineering insights.
 
 ## Tech Blog & Engineering Notes
 Find my latest technical writing, system design articles, and engineering insights here:
@@ -11,9 +11,5 @@ Find my latest technical writing, system design articles, and engineering insigh
 
 ## Key Technical Interests
 - Backend Engineering & Distributed Systems
-- Software Architecture & Design Patterns
-- Open Source & Developer Tooling
-
-## Repository Structure
-- `index.html`: Personal portfolio web page
-- `README.md`: Documentation for this portfolio repository
+- Developer Infrastructure & Tooling
+- Cloud Native Technologies
